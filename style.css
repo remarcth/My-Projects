@@ -1,50 +1,134 @@
-* {
+*{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Poppins';
+  font-family: 'Poppins', Sans-Serif;
+}
+
+.html, body {
+  background: #1e2a3a;
 }
 
 .latar {
+  background: #1e2a3a;
   width: 100%;
-  height: 100vh;
-  background: white;
+  min-height: 100vh;
+  
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
 }
 
-.kartu {
+.latar-sampul {
   background: none;
-  padding: 40px;
 }
 
-.link-kartu {
+.sampul {
+  width: 100%;
+  height: auto;
+  border-radius: 30px;
+  padding: 20px;
+}
+
+.judul {
+  text-align: center;
+  padding: 5px;
+  font-size: 22px;
+  color: white;
+}
+
+.garis {
+  width: 30%;
+  height: 2px;
+  background: linear-gradient(90deg, pink, cyan);
+  border-radius: 3px;
+  margin: 10px auto;
+}
+
+.desk {
+  text-align: center;
+  color: white;
+  font-size: 10px;
+  padding: 10px;
+}
+
+
+.induk-produk {
+  padding: 20px;
+}
+
+.produk {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  background: none;
+  border: 1px solid white;
+  border-radius: 5px;
+  padding: 20px;
+  margin: 10px 0;
+}
+
+.link-produk {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-decoration: none;
-  background: cyan;
-  padding: 30px;
-  border-radius: 30px;
+  width: 82px;
+  height: 100px;
+  background: hwb(0 100% 0%);
+  padding: 10px;
+  border-radius: 9px;
+  transition: 0.3s;
   cursor: pointer;
-  transition: 0.4s;
 }
 
-.link-kartu:active {
+.link-produk:hover {
+  transform: translateY(-3px);
+}
+
+.link-produk:active {
   transform: scale(0.9);
 }
 
-.gambar {
+.gambar-produk {
   width: auto;
-  height: 150px;
-  border-radius: 30px;
+  height: 50px;
+  border-radius: 10px;
 }
 
-.judul-produk {
-  color: black;
-  font-size: 20px;
-  margin-top: 15px;
+.nama-produk {
+  font-size: 10px;
+  margin-top: 7px;
+  color: lab(0% 0 0);
   text-align: center;
+
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.news {
+  text-align: center;
+  font-size: 5px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+
+.c {
+  text-align: center;
+  margin-top: auto;
+  padding: 30px;
+  background: #111822;
+  
+}
+
+.c p {
+  color: white;
+  font-size: 10px;
+  font-weight: 600;
 }
