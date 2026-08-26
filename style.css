@@ -1,123 +1,45 @@
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Poppins', Sans-Serif;
 }
 
-.html, body {
-  background: #1e2a3a;
-}
-
-.latar {
-  background: #1e2a3a;
+body {
+  background: hwb(0 60% 40%);
   width: 100%;
-  min-height: 100vh;
-  
+  height: 100vh;
   display: flex;
   flex-direction: column;
-}
-
-.latar-sampul {
-  background: none;
-}
-
-.sampul {
-  width: 100%;
-  height: auto;
-  border-radius: 30px;
-  padding: 20px;
-}
-
-.judul {
-  text-align: center;
-  padding: 5px;
-  font-size: 22px;
-  color: white;
-}
-
-.garis {
-  width: 30%;
-  height: 2px;
-  background: linear-gradient(90deg, pink, cyan);
-  border-radius: 3px;
-  margin: 10px auto;
-}
-
-.desk {
-  text-align: center;
-  color: white;
-  font-size: 10px;
+  justify-content: center;
+  font-family: 'Poppins';
   padding: 10px;
 }
 
-.kartu {
+navbar {
   display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: 50px 30px;
+  width: 100%;
+  height: 60px;
+  background: white;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1rem;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5019607843137255);
 }
 
-.link-kartu {
+navbar div img {
+  width: 40px;
+  border-radius: 10px;
+}
+
+navbar ul {
+  list-style: none;
   display: flex;
   align-items: center;
-  width: 100%;
-  height: 55px;
-  padding: 20px;
+  gap: 10px;
+  font-size: 13px;
+}
+
+navbar ul li a {
   text-decoration: none;
-  background: linear-gradient(90deg, #fff, cyan, #fff);
-  border-radius: 10px;
-  cursor: pointer;
-  transition: 0.5s;
-}
-
-.link-kartu:active {
-  transform: scale(0.9);
-}
-
-/*
-.kartu h3 {
-  text-align: center;
-  color: white;
-  font-size: 10px;
-  border: 1px solid white;
-  padding: 5px;
-  margin-right: 180px;
-  border-radius: 1px;
-}
-*/
-
-.kartu img {
-  width: 45px;
-  height: auto;
-  object-fit: cover;
-  border-radius: 8px;
-}
-
-.kartu h4 {
-  margin-left: 15px;
-  color: black;
-  font-size: 15px;
-}
-
-.kartu p {
-  text-align: center;
-  padding: 10px;
-  font-size: 10px;
-  color: white;
-  font-weight: 70;
-}
-
-.c {
-  text-align: center;
-  margin-top: auto;
-  padding: 30px;
-  background: #111822;
-  
-}
-
-.c p {
-  color: white;
-  font-size: 10px;
-  font-weight: 600;
+  color: red;
 }
