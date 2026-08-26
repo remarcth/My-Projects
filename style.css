@@ -1,123 +1,92 @@
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Poppins', Sans-Serif;
 }
 
-.html, body {
-  background: #1e2a3a;
-}
-
-.latar {
-  background: #1e2a3a;
-  width: 100%;
-  min-height: 100vh;
-  
+paper {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: white;
+  padding: 40px;
 }
 
-.latar-sampul {
+paper sub-paper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 320px;
+  background: white;
+  border: 1px solid hwb(0 85% 15%);
+  border-radius: 15px;
+  font-family: 'Poppins';
+  box-shadow: 0 0px 15px rgba(142, 160, 244, 0.7019607843137254)
+}
+
+paper sub-paper h1 {
+  font-size: 20px;
+  text-align: center;
+  background: none;
+  color: hwb(209 32% 5%);
+  margin: 20px;
+}
+
+paper sub-paper div {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 10px;
   background: none;
 }
 
-.sampul {
-  width: 100%;
-  height: auto;
-  border-radius: 30px;
-  padding: 20px;
-}
-
-.judul {
-  text-align: center;
-  padding: 5px;
-  font-size: 22px;
-  color: white;
-}
-
-.garis {
-  width: 30%;
-  height: 2px;
-  background: linear-gradient(90deg, pink, cyan);
-  border-radius: 3px;
-  margin: 10px auto;
-}
-
-.desk {
-  text-align: center;
-  color: white;
-  font-size: 10px;
-  padding: 10px;
-}
-
-.kartu {
+paper sub-paper div divo {
+  margin-bottom: 20px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 50px 30px;
 }
 
-.link-kartu {
+paper sub-paper div divo p {
+  font-size: 11px;
+}
+
+sub-paper input {
+  width: 100%;
+  padding: 8px;
+  outline: none;
+  font-size: 12px;
+  border: 1px solid hwb(0 15% 85%);
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+sub-paper input:focus {
+  background: hwb(209 80% 9%);
+  border-color: lab(0% 0 0);
+}
+
+paper diva {
   display: flex;
   align-items: center;
+}
+
+paper button {
   width: 100%;
-  height: 55px;
-  padding: 20px;
-  text-decoration: none;
-  background: linear-gradient(90deg, #fff, cyan, #fff);
-  border-radius: 10px;
-  cursor: pointer;
-  transition: 0.5s;
-}
-
-.link-kartu:active {
-  transform: scale(0.9);
-}
-
-/*
-.kartu h3 {
-  text-align: center;
-  color: white;
-  font-size: 10px;
-  border: 1px solid white;
-  padding: 5px;
-  margin-right: 180px;
-  border-radius: 1px;
-}
-*/
-
-.kartu img {
-  width: 45px;
-  height: auto;
-  object-fit: cover;
+  height: 40px;
+  background: #4f92ed;
+  border: none;
   border-radius: 8px;
-}
-
-.kartu h4 {
-  margin-left: 15px;
-  color: black;
-  font-size: 15px;
-}
-
-.kartu p {
-  text-align: center;
-  padding: 10px;
-  font-size: 10px;
+  margin: 15px 0;
   color: white;
-  font-weight: 70;
+  cursor: pointer;
+
+  transition: 0.3s;
 }
 
-.c {
-  text-align: center;
-  margin-top: auto;
-  padding: 30px;
-  background: #111822;
-  
-}
-
-.c p {
-  color: white;
-  font-size: 10px;
-  font-weight: 600;
+paper button:active {
+  transform: scale(0.9);
 }
